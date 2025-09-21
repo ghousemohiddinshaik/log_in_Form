@@ -1,0 +1,58 @@
+# Node modules for React frontend
+/node_modules/
+
+# Build output of React frontend
+/build/
+/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment variable files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Mac OS system files
+.DS_Store
+
+# VSCode/editor folders
+.vscode/
+.idea/
+
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python egg and distribution files
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Uvicorn and FastAPI log files (if any)
+*.log
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# PyCharm project files
+*.iml
+.idea/
+
+# Test and cache files
+.pytest_cache/
+.cache/
